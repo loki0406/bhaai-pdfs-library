@@ -8,9 +8,7 @@ function shutdownMarkup(){
    <div class="section-drive-block"><h3>📚 B.Tech R23 Materials (2023–2027)</h3><p>Access all PDFs, study materials, and resources through the Google Drive link below.</p><p class="section-drive-detail"><strong>All ACETR23 syllabus subject PDFs and study materials are available in this Drive folder.</strong> You can access current and past materials here.</p><a class="section-drive-button" href="${driveUrl}" target="_blank" rel="noopener noreferrer"><span aria-hidden="true">📂</span> Access Materials on Google Drive <span aria-hidden="true">↗</span></a></div>
    <p>Due to database free-tier limitations and usage limits being exceeded, the <strong>BHAAI PDFs website has been discontinued.</strong></p>
    <p class="section-shutdown-thanks">We sincerely thank everyone who visited, downloaded PDFs, shared our website, and supported us throughout this journey. ❤️</p>
-   <div class="section-shutdown-whatsapp"><span>PDF SHARING ISN'T STOPPING!</span><p><strong>EMI SEM PDFs and OM SEM PDFs</strong> will continue to be shared exclusively through our WhatsApp group.</p></div>
    <p class="section-shutdown-thankyou">Thank you for being part of BHAAI PDFs.</p>
-   <p class="section-shutdown-footer">Website discontinued. PDF sharing continues via WhatsApp. ❤️</p>
    <a class="section-shutdown-creators" href="/creators-note.html">CREATORS PROFILES ↗</a>
   </div>
  </section>`;
