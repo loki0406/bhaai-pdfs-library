@@ -1,6 +1,6 @@
 import {subjects as courseSubjects,findSubject} from './subjects.js';
 const sections=[['Mid-1','Mid-1 PDFs','mid1','Start strong. Revise the essentials.'],['Mid-2','Mid-2 PDFs','mid2','Your next round of revision.'],['Semester','Semester PDFs','semester','The bigger picture, all together.'],['General','Other Imp Documents','other','The useful things beyond the syllabus.']];
-const maintenanceMode=true;
+const maintenanceMode=false;
 export function setupLibrary({getResources,onChange,onBack=onChange}){
  const root=document.querySelector('#section-cards'),nav=document.querySelector('#shelf-navigation');let current='',subject='';
  const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
