@@ -61,7 +61,9 @@ async function load(){
   }catch(error){supabaseError=error?.message||'Supabase materials unavailable';}})();
   await Promise.allSettled([gitTask,supabaseTask]);
   resources=[...git,...uploads];
-  if(!resources.length)resources=createDemoResources();
+  const demoResources=createDemoResources();
+  const missingDemo=demoResources.filter(demo=>!resources.some(real=>real.category===demo.category&&real.subject===demo.subject));
+  resources=[...resources,...missingDemo];
   render();
   if(gitError&&supabaseError)$('#catalogue-status').textContent='Materials could not be loaded from either source. '+gitError+' · '+supabaseError+' — Please refresh or try again.';
   else if(gitError)$('#catalogue-status').textContent='GitHub catalogue unavailable. Showing Supabase uploads.';
