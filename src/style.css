@@ -499,3 +499,86 @@ body{transition:background-color .45s ease,color .45s ease}
 .section-shutdown-creators{display:flex;align-items:center;justify-content:center;width:100%;margin-top:8px;padding:13px 16px;border:1px solid #b65b2d;border-radius:13px;background:#ffeddf;color:#87330f;text-decoration:none;font-weight:800;font-size:13px;letter-spacing:.4px}
 .section-shutdown-creators:hover{background:#ffe0c8}
 @media(max-width:600px){.section-shutdown{margin:20px 0 32px;padding:14px;border-radius:19px}.section-shutdown-top{padding:17px 10px}.section-shutdown-body>p{font-size:13px}.section-drive-block{padding:16px 12px}.section-shutdown-whatsapp{padding:13px}}
+
+
+/* Homepage shutdown popup: compact, fully visible layout without an inner scrollbar */
+.shutdown-notice{
+  width:min(560px,calc(100vw - 24px))!important;
+  max-height:calc(100dvh - 24px)!important;
+  overflow:hidden!important;
+  box-sizing:border-box;
+}
+.shutdown-panel{
+  box-sizing:border-box;
+  padding:clamp(10px,2vh,18px)!important;
+}
+.shutdown-top{
+  padding:clamp(10px,1.8vh,16px) 12px!important;
+}
+.shutdown-top h2{
+  margin:7px 0 2px!important;
+  font-size:clamp(25px,5vw,34px)!important;
+  line-height:1.05!important;
+}
+.shutdown-title{
+  font-size:clamp(17px,3.6vw,21px)!important;
+  line-height:1.1!important;
+}
+.shutdown-body{
+  padding:2px 1px!important;
+}
+.shutdown-body p{
+  margin:clamp(7px,1.2vh,11px) 0!important;
+  font-size:13px!important;
+  line-height:1.45!important;
+}
+.shutdown-drive{
+  margin:8px 0 10px!important;
+  padding:clamp(10px,1.6vh,14px) 12px!important;
+}
+.shutdown-drive h3{
+  margin:0 0 6px!important;
+  font-size:clamp(16px,3.4vw,19px)!important;
+  line-height:1.2!important;
+}
+.shutdown-drive p{
+  margin:6px 0!important;
+  font-size:12px!important;
+  line-height:1.4!important;
+}
+.shutdown-drive .shutdown-drive-note{
+  margin-bottom:8px!important;
+  font-size:11px!important;
+}
+.shutdown-drive-link{
+  min-height:42px;
+  padding:9px 12px!important;
+  font-size:12px!important;
+}
+.shutdown-creators-link{
+  margin-top:6px!important;
+  padding:10px 12px!important;
+  font-size:12px!important;
+}
+.shutdown-notice button{
+  margin-top:6px!important;
+  padding:11px 12px!important;
+  font-size:12px!important;
+}
+@media(max-width:600px){
+  .shutdown-notice{
+    width:min(520px,calc(100vw - 20px))!important;
+    max-height:calc(100dvh - 20px)!important;
+  }
+  .shutdown-panel{padding:10px!important}
+  .shutdown-body p{font-size:12px!important}
+}
+@media(max-height:700px){
+  .shutdown-panel{padding:8px!important}
+  .shutdown-top{padding:8px 10px!important}
+  .shutdown-body p{margin:6px 0!important;line-height:1.35!important}
+  .shutdown-drive{margin:6px 0 8px!important;padding:8px 10px!important}
+  .shutdown-drive p{margin:4px 0!important}
+  .shutdown-creators-link{padding:8px 10px!important}
+  .shutdown-notice button{padding:9px 10px!important}
+}
